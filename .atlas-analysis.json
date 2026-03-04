@@ -1,0 +1,78 @@
+{
+  "projectType": "frontend",
+  "projectName": "Gemini Live API Web Console",
+  "projectDescription": "A React-based starter app for using the Gemini Live API over websockets with real-time audio and video streaming.",
+  "theme": "palm",
+  "primaryColor": "#4285f4",
+  "lightColor": "#8ab4f8",
+  "darkColor": "#1967d2",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Get Started",
+        "pages": [
+          "introduction",
+          "quickstart",
+          "installation"
+        ]
+      },
+      {
+        "group": "Core Concepts",
+        "pages": [
+          "concepts/live-api",
+          "concepts/audio-streaming",
+          "concepts/media-capture"
+        ]
+      },
+      {
+        "group": "Components",
+        "pages": [
+          "components/live-api-context",
+          "components/audio-pulse",
+          "components/control-tray",
+          "components/logger",
+          "components/altair"
+        ]
+      },
+      {
+        "group": "API Reference",
+        "pages": [
+          "api/genai-live-client",
+          "api/audio-recorder",
+          "api/audio-streamer",
+          "api/hooks"
+        ]
+      },
+      {
+        "group": "Examples",
+        "pages": [
+          "examples/basic-usage",
+          "examples/function-calling",
+          "examples/google-search",
+          "examples/custom-tools"
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Real-time audio streaming with Gemini Live API",
+    "WebSocket-based bidirectional communication",
+    "Audio recording and playback with Web Audio API",
+    "Screen capture and webcam integration",
+    "Function calling and tool integration",
+    "Google Search grounding support",
+    "Vega chart rendering",
+    "Unified logging for debugging"
+  ],
+  "publicApiSurface": [
+    "GenAILiveClient",
+    "LiveAPIProvider",
+    "useLiveAPIContext",
+    "useLiveAPI",
+    "AudioRecorder",
+    "AudioStreamer",
+    "useMediaStreamMux",
+    "useWebcam",
+    "useScreenCapture"
+  ]
+}
